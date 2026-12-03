@@ -704,7 +704,7 @@ function showTehosmotr(catalog) {
 }
 
 function showCheck(catalog) {
-  const price = catalog.checkPrice || 30;
+  const price = catalog.checkPrice || 50;
   const status = el("div", { class: "stack" });
   const query = field(["query", "VIN или госномер", "text", true]);
   const email = catalog.admin ? null : field(["email", "Email для чека", "email", true]);
